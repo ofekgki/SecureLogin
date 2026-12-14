@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lock: silver shackle, emerald body, navy keyhole. Kept inside the 66dp adaptive-icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shackle -->
+    <path
+        android:pathData="M42,53 V44 A12,12 0 0 1 66,44 V53"
+        android:strokeColor="#FFCBD5E1"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <!-- Body -->
+    <path android:pathData="M42,52 H66 A6,6 0 0 1 72,58 V72 A6,6 0 0 1 66,78 H42 A6,6 0 0 1 36,72 V58 A6,6 0 0 1 42,52 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="36" android:startY="52"
+                android:endX="72" android:endY="78"
+                android:startColor="#FF34D399"
+                android:endColor="#FF059669" />
+        </aapt:attr>
+    </path>
+    <!-- Keyhole -->
+    <path
+        android:pathData="M52.3,65.6 A4,4 0 1 1 55.7,65.6 L56.5,72 L51.5,72 Z"
+        android:fillColor="#FF0A0F1C" />
+</vector>
